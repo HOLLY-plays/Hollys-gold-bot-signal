@@ -1,0 +1,1 @@
+# Hollys-gold-bot-signal
